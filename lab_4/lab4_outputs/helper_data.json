@@ -1,0 +1,16 @@
+{
+  "scheme": "fuzzy_commitment_repetition_code",
+  "fingerprint_label": "2_1",
+  "feature_vector_length": 512,
+  "secret_length_bits": 128,
+  "repetition_factor": 4,
+  "helper_bits_b64": "8mUlWc901dOPktX4D4tVygyppUkKs9OujqXRBQ7rAPYOqw8nCqpSDAriDwKK5qUFGoAb9/EE8AAv8H//D/8PDw==",
+  "key_digest": "f8eca522ea48fa0594e203ee23ddb40632a4b10bb6463b855edc444eaec02cb5",
+  "salt_b64": "tR4tJ8/cneD7LmR4Mcy3Kg==",
+  "nonce_b64": "RkPm350KQiqy4CN74wMC3w==",
+  "tag_b64": "kHyW9d+CaWIUj2+cuoziSDTXNVzR80/BLmv/VBQRLv0=",
+  "encrypted_file": "encrypted_payload.bin",
+  "original_filename": "data.txt",
+  "minutiae_count": 540,
+  "vector_density": 0.3633
+}

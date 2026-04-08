@@ -1,0 +1,4561 @@
+{
+    "fingerprint_id": "FP_001",
+    "minutiae_count": 911,
+    "minutiae": [
+        {
+            "x": 1,
+            "y": 12,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 1,
+            "y": 18,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 1,
+            "y": 85,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 1,
+            "y": 95,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 1,
+            "y": 107,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 1,
+            "y": 118,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 1,
+            "y": 127,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 1,
+            "y": 135,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 1,
+            "y": 156,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 1,
+            "y": 179,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 2,
+            "y": 72,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 2,
+            "y": 208,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 2,
+            "y": 222,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 3,
+            "y": 76,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 3,
+            "y": 77,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 3,
+            "y": 81,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 3,
+            "y": 209,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 3,
+            "y": 211,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 3,
+            "y": 226,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 4,
+            "y": 21,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 4,
+            "y": 23,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 4,
+            "y": 47,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 4,
+            "y": 58,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 4,
+            "y": 63,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 4,
+            "y": 208,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 4,
+            "y": 214,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 4,
+            "y": 245,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 5,
+            "y": 36,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 5,
+            "y": 41,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 5,
+            "y": 51,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 5,
+            "y": 76,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 5,
+            "y": 214,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 5,
+            "y": 223,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 5,
+            "y": 233,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 5,
+            "y": 237,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 6,
+            "y": 32,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 6,
+            "y": 238,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 7,
+            "y": 190,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 7,
+            "y": 232,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 8,
+            "y": 26,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 8,
+            "y": 31,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 8,
+            "y": 69,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 8,
+            "y": 70,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 8,
+            "y": 74,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 8,
+            "y": 183,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 8,
+            "y": 212,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 8,
+            "y": 239,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 9,
+            "y": 42,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 9,
+            "y": 75,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 9,
+            "y": 110,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 9,
+            "y": 222,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 10,
+            "y": 21,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 10,
+            "y": 24,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 10,
+            "y": 48,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 10,
+            "y": 51,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 10,
+            "y": 56,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 10,
+            "y": 224,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 11,
+            "y": 243,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 12,
+            "y": 53,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 12,
+            "y": 54,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 12,
+            "y": 67,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 12,
+            "y": 68,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 12,
+            "y": 184,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 12,
+            "y": 215,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 12,
+            "y": 224,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 12,
+            "y": 244,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 13,
+            "y": 27,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 13,
+            "y": 249,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 14,
+            "y": 34,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 14,
+            "y": 44,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 14,
+            "y": 51,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 14,
+            "y": 61,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 14,
+            "y": 232,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 15,
+            "y": 27,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 15,
+            "y": 30,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 15,
+            "y": 60,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 15,
+            "y": 70,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 15,
+            "y": 179,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 15,
+            "y": 228,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 16,
+            "y": 29,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 16,
+            "y": 78,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 17,
+            "y": 19,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 17,
+            "y": 26,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 17,
+            "y": 222,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 17,
+            "y": 233,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 17,
+            "y": 242,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 18,
+            "y": 34,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 18,
+            "y": 40,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 18,
+            "y": 77,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 18,
+            "y": 179,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 18,
+            "y": 227,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 19,
+            "y": 50,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 19,
+            "y": 74,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 19,
+            "y": 232,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 19,
+            "y": 254,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 20,
+            "y": 30,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 20,
+            "y": 31,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 20,
+            "y": 233,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 20,
+            "y": 236,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 20,
+            "y": 250,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 21,
+            "y": 237,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 22,
+            "y": 32,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 22,
+            "y": 52,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 22,
+            "y": 61,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 22,
+            "y": 85,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 22,
+            "y": 247,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 22,
+            "y": 248,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 23,
+            "y": 17,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 23,
+            "y": 31,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 23,
+            "y": 60,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 24,
+            "y": 24,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 24,
+            "y": 30,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 24,
+            "y": 32,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 24,
+            "y": 47,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 24,
+            "y": 60,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 25,
+            "y": 25,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 25,
+            "y": 32,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 25,
+            "y": 90,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 25,
+            "y": 232,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 26,
+            "y": 25,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 26,
+            "y": 33,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 26,
+            "y": 34,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 26,
+            "y": 238,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 26,
+            "y": 245,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 27,
+            "y": 230,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 27,
+            "y": 249,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 28,
+            "y": 64,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 28,
+            "y": 239,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 29,
+            "y": 28,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 29,
+            "y": 38,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 29,
+            "y": 57,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 29,
+            "y": 182,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 29,
+            "y": 242,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 29,
+            "y": 252,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 31,
+            "y": 26,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 31,
+            "y": 39,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 31,
+            "y": 61,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 31,
+            "y": 182,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 31,
+            "y": 251,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 32,
+            "y": 16,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 32,
+            "y": 252,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 33,
+            "y": 246,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 35,
+            "y": 34,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 35,
+            "y": 44,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 35,
+            "y": 45,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 35,
+            "y": 50,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 36,
+            "y": 25,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 36,
+            "y": 27,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 36,
+            "y": 91,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 36,
+            "y": 251,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 37,
+            "y": 159,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 37,
+            "y": 244,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 38,
+            "y": 34,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 38,
+            "y": 56,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 39,
+            "y": 250,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 39,
+            "y": 251,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 40,
+            "y": 28,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 40,
+            "y": 37,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 40,
+            "y": 40,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 40,
+            "y": 161,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 41,
+            "y": 58,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 42,
+            "y": 21,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 42,
+            "y": 65,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 43,
+            "y": 14,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 43,
+            "y": 19,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 43,
+            "y": 34,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 43,
+            "y": 69,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 44,
+            "y": 62,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 45,
+            "y": 12,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 45,
+            "y": 37,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 45,
+            "y": 55,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 45,
+            "y": 218,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 46,
+            "y": 9,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 46,
+            "y": 10,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 46,
+            "y": 42,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 46,
+            "y": 53,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 46,
+            "y": 55,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 47,
+            "y": 19,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 47,
+            "y": 35,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 47,
+            "y": 55,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 48,
+            "y": 18,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 48,
+            "y": 35,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 48,
+            "y": 172,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 48,
+            "y": 176,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 48,
+            "y": 247,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 49,
+            "y": 19,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 49,
+            "y": 20,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 49,
+            "y": 45,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 49,
+            "y": 248,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 50,
+            "y": 10,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 50,
+            "y": 14,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 50,
+            "y": 17,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 50,
+            "y": 37,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 50,
+            "y": 52,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 50,
+            "y": 134,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 50,
+            "y": 252,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 51,
+            "y": 15,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 51,
+            "y": 28,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 52,
+            "y": 246,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 53,
+            "y": 218,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 55,
+            "y": 22,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 55,
+            "y": 50,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 56,
+            "y": 12,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 56,
+            "y": 22,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 56,
+            "y": 29,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 57,
+            "y": 10,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 57,
+            "y": 137,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 58,
+            "y": 35,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 58,
+            "y": 42,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 58,
+            "y": 48,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 59,
+            "y": 26,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 59,
+            "y": 36,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 59,
+            "y": 43,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 60,
+            "y": 51,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 61,
+            "y": 52,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 61,
+            "y": 55,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 62,
+            "y": 12,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 62,
+            "y": 16,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 64,
+            "y": 9,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 64,
+            "y": 24,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 64,
+            "y": 35,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 64,
+            "y": 204,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 65,
+            "y": 42,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 65,
+            "y": 197,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 66,
+            "y": 10,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 66,
+            "y": 14,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 67,
+            "y": 7,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 67,
+            "y": 9,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 67,
+            "y": 43,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 68,
+            "y": 31,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 68,
+            "y": 51,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 68,
+            "y": 61,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 68,
+            "y": 110,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 68,
+            "y": 204,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 70,
+            "y": 11,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 70,
+            "y": 30,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 70,
+            "y": 32,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 70,
+            "y": 40,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 71,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 71,
+            "y": 11,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 71,
+            "y": 20,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 71,
+            "y": 21,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 71,
+            "y": 30,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 71,
+            "y": 31,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 71,
+            "y": 40,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 71,
+            "y": 47,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 71,
+            "y": 198,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 72,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 72,
+            "y": 13,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 72,
+            "y": 31,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 72,
+            "y": 41,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 72,
+            "y": 55,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 73,
+            "y": 28,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 73,
+            "y": 149,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 74,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 74,
+            "y": 25,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 74,
+            "y": 32,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 75,
+            "y": 4,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 75,
+            "y": 48,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 75,
+            "y": 53,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 77,
+            "y": 5,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 77,
+            "y": 7,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 77,
+            "y": 8,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 77,
+            "y": 42,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 77,
+            "y": 203,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 78,
+            "y": 45,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 80,
+            "y": 37,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 80,
+            "y": 203,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 81,
+            "y": 11,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 82,
+            "y": 1,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 82,
+            "y": 22,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 82,
+            "y": 37,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 82,
+            "y": 47,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 82,
+            "y": 53,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 82,
+            "y": 139,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 83,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 83,
+            "y": 29,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 83,
+            "y": 46,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 84,
+            "y": 16,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 84,
+            "y": 41,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 84,
+            "y": 56,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 85,
+            "y": 4,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 86,
+            "y": 2,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 86,
+            "y": 120,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 87,
+            "y": 7,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 87,
+            "y": 142,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 87,
+            "y": 145,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 87,
+            "y": 253,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 90,
+            "y": 7,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 90,
+            "y": 11,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 90,
+            "y": 24,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 90,
+            "y": 32,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 90,
+            "y": 44,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 90,
+            "y": 52,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 90,
+            "y": 124,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 91,
+            "y": 1,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 91,
+            "y": 20,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 91,
+            "y": 23,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 91,
+            "y": 43,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 91,
+            "y": 53,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 92,
+            "y": 2,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 92,
+            "y": 5,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 92,
+            "y": 34,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 92,
+            "y": 41,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 93,
+            "y": 42,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 93,
+            "y": 54,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 94,
+            "y": 1,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 94,
+            "y": 7,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 95,
+            "y": 57,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 95,
+            "y": 148,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 96,
+            "y": 1,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 96,
+            "y": 2,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 96,
+            "y": 253,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 97,
+            "y": 10,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 98,
+            "y": 13,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 98,
+            "y": 42,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 98,
+            "y": 57,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 98,
+            "y": 122,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 99,
+            "y": 164,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 100,
+            "y": 2,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 100,
+            "y": 25,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 100,
+            "y": 156,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 101,
+            "y": 52,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 101,
+            "y": 53,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 101,
+            "y": 157,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 101,
+            "y": 164,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 102,
+            "y": 34,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 102,
+            "y": 39,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 103,
+            "y": 62,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 103,
+            "y": 253,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 104,
+            "y": 4,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 104,
+            "y": 6,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 104,
+            "y": 17,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 104,
+            "y": 32,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 104,
+            "y": 42,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 105,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 106,
+            "y": 7,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 106,
+            "y": 8,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 106,
+            "y": 56,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 106,
+            "y": 60,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 107,
+            "y": 2,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 107,
+            "y": 15,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 108,
+            "y": 7,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 109,
+            "y": 1,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 109,
+            "y": 17,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 109,
+            "y": 47,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 109,
+            "y": 188,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 111,
+            "y": 48,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 111,
+            "y": 247,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 112,
+            "y": 14,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 112,
+            "y": 29,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 112,
+            "y": 31,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 112,
+            "y": 33,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 112,
+            "y": 117,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 112,
+            "y": 253,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 113,
+            "y": 27,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 113,
+            "y": 46,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 113,
+            "y": 60,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 113,
+            "y": 118,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 113,
+            "y": 121,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 114,
+            "y": 12,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 114,
+            "y": 21,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 114,
+            "y": 22,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 115,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 115,
+            "y": 64,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 115,
+            "y": 190,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 116,
+            "y": 4,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 116,
+            "y": 20,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 116,
+            "y": 49,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 116,
+            "y": 132,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 116,
+            "y": 238,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 117,
+            "y": 244,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 118,
+            "y": 9,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 118,
+            "y": 126,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 118,
+            "y": 245,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 119,
+            "y": 17,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 120,
+            "y": 47,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 120,
+            "y": 133,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 121,
+            "y": 12,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 121,
+            "y": 46,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 122,
+            "y": 47,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 122,
+            "y": 184,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 122,
+            "y": 203,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 122,
+            "y": 236,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 123,
+            "y": 48,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 123,
+            "y": 49,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 124,
+            "y": 31,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 124,
+            "y": 32,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 124,
+            "y": 139,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 124,
+            "y": 242,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 125,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 125,
+            "y": 63,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 125,
+            "y": 69,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 125,
+            "y": 184,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 125,
+            "y": 203,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 126,
+            "y": 86,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 127,
+            "y": 8,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 127,
+            "y": 54,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 129,
+            "y": 9,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 129,
+            "y": 213,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 130,
+            "y": 29,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 130,
+            "y": 53,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 131,
+            "y": 30,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 132,
+            "y": 6,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 133,
+            "y": 69,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 134,
+            "y": 18,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 135,
+            "y": 15,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 136,
+            "y": 14,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 136,
+            "y": 64,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 136,
+            "y": 66,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 136,
+            "y": 213,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 137,
+            "y": 27,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 137,
+            "y": 46,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 137,
+            "y": 161,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 138,
+            "y": 16,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 138,
+            "y": 149,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 139,
+            "y": 15,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 140,
+            "y": 7,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 140,
+            "y": 9,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 140,
+            "y": 16,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 141,
+            "y": 15,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 141,
+            "y": 75,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 142,
+            "y": 16,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 142,
+            "y": 89,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 142,
+            "y": 153,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 142,
+            "y": 193,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 143,
+            "y": 21,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 143,
+            "y": 24,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 143,
+            "y": 165,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 143,
+            "y": 225,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 144,
+            "y": 12,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 144,
+            "y": 47,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 144,
+            "y": 91,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 145,
+            "y": 27,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 145,
+            "y": 31,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 145,
+            "y": 196,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 145,
+            "y": 227,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 146,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 146,
+            "y": 28,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 147,
+            "y": 21,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 147,
+            "y": 143,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 148,
+            "y": 15,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 148,
+            "y": 75,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 148,
+            "y": 82,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 149,
+            "y": 33,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 149,
+            "y": 230,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 150,
+            "y": 75,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 150,
+            "y": 109,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 151,
+            "y": 5,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 151,
+            "y": 74,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 151,
+            "y": 112,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 152,
+            "y": 26,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 152,
+            "y": 38,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 152,
+            "y": 114,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 152,
+            "y": 186,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 152,
+            "y": 213,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 153,
+            "y": 33,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 153,
+            "y": 54,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 153,
+            "y": 63,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 153,
+            "y": 67,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 153,
+            "y": 191,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 154,
+            "y": 1,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 154,
+            "y": 10,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 154,
+            "y": 11,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 154,
+            "y": 14,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 154,
+            "y": 62,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 154,
+            "y": 88,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 155,
+            "y": 186,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 156,
+            "y": 1,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 157,
+            "y": 1,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 157,
+            "y": 26,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 157,
+            "y": 57,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 158,
+            "y": 9,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 158,
+            "y": 16,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 158,
+            "y": 214,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 158,
+            "y": 254,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 159,
+            "y": 2,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 159,
+            "y": 8,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 159,
+            "y": 56,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 160,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 160,
+            "y": 9,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 160,
+            "y": 10,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 160,
+            "y": 178,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 161,
+            "y": 44,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 162,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 163,
+            "y": 43,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 163,
+            "y": 77,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 163,
+            "y": 81,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 163,
+            "y": 140,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 164,
+            "y": 6,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 164,
+            "y": 21,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 164,
+            "y": 24,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 165,
+            "y": 42,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 166,
+            "y": 10,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 166,
+            "y": 15,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 166,
+            "y": 86,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 166,
+            "y": 87,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 166,
+            "y": 88,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 166,
+            "y": 143,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 166,
+            "y": 253,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 167,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 167,
+            "y": 27,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 167,
+            "y": 31,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 167,
+            "y": 42,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 167,
+            "y": 150,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 167,
+            "y": 180,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 168,
+            "y": 33,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 168,
+            "y": 43,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 169,
+            "y": 34,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 169,
+            "y": 54,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 169,
+            "y": 183,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 169,
+            "y": 238,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 170,
+            "y": 55,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 170,
+            "y": 153,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 171,
+            "y": 13,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 171,
+            "y": 14,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 171,
+            "y": 41,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 172,
+            "y": 177,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 172,
+            "y": 205,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 173,
+            "y": 22,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 173,
+            "y": 41,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 174,
+            "y": 4,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 174,
+            "y": 9,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 174,
+            "y": 23,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 174,
+            "y": 58,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 174,
+            "y": 59,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 174,
+            "y": 60,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 174,
+            "y": 72,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 175,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 175,
+            "y": 237,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 176,
+            "y": 38,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 176,
+            "y": 41,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 176,
+            "y": 87,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 177,
+            "y": 42,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 177,
+            "y": 52,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 177,
+            "y": 192,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 178,
+            "y": 6,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 178,
+            "y": 28,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 179,
+            "y": 17,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 179,
+            "y": 18,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 180,
+            "y": 12,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 180,
+            "y": 115,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 180,
+            "y": 247,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 181,
+            "y": 7,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 181,
+            "y": 18,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 181,
+            "y": 29,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 181,
+            "y": 42,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 181,
+            "y": 106,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 182,
+            "y": 33,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 182,
+            "y": 44,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 182,
+            "y": 213,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 183,
+            "y": 48,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 183,
+            "y": 117,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 184,
+            "y": 7,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 184,
+            "y": 18,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 184,
+            "y": 109,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 184,
+            "y": 190,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 185,
+            "y": 27,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 185,
+            "y": 48,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 185,
+            "y": 102,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 185,
+            "y": 213,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 185,
+            "y": 237,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 186,
+            "y": 23,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 186,
+            "y": 196,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 186,
+            "y": 245,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 187,
+            "y": 143,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 187,
+            "y": 178,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 188,
+            "y": 15,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 188,
+            "y": 157,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 188,
+            "y": 192,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 189,
+            "y": 44,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 189,
+            "y": 45,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 189,
+            "y": 73,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 189,
+            "y": 74,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 190,
+            "y": 11,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 190,
+            "y": 23,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 191,
+            "y": 26,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 191,
+            "y": 27,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 191,
+            "y": 34,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 191,
+            "y": 47,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 191,
+            "y": 48,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 191,
+            "y": 254,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 192,
+            "y": 7,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 192,
+            "y": 10,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 192,
+            "y": 57,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 192,
+            "y": 106,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 193,
+            "y": 6,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 193,
+            "y": 78,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 193,
+            "y": 109,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 193,
+            "y": 149,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 193,
+            "y": 162,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 193,
+            "y": 210,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 193,
+            "y": 236,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 194,
+            "y": 53,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 195,
+            "y": 211,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 196,
+            "y": 45,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 196,
+            "y": 61,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 196,
+            "y": 82,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 196,
+            "y": 89,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 197,
+            "y": 2,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 197,
+            "y": 25,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 197,
+            "y": 46,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 197,
+            "y": 62,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 197,
+            "y": 245,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 198,
+            "y": 8,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 198,
+            "y": 57,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 198,
+            "y": 62,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 199,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 199,
+            "y": 49,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 199,
+            "y": 56,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 199,
+            "y": 63,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 200,
+            "y": 244,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 201,
+            "y": 20,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 201,
+            "y": 63,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 201,
+            "y": 254,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 202,
+            "y": 30,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 202,
+            "y": 35,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 202,
+            "y": 49,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 203,
+            "y": 20,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 203,
+            "y": 32,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 203,
+            "y": 45,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 203,
+            "y": 213,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 204,
+            "y": 14,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 204,
+            "y": 37,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 204,
+            "y": 44,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 204,
+            "y": 58,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 204,
+            "y": 61,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 205,
+            "y": 9,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 205,
+            "y": 13,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 205,
+            "y": 62,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 205,
+            "y": 66,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 205,
+            "y": 126,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 206,
+            "y": 23,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 206,
+            "y": 62,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 207,
+            "y": 9,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 207,
+            "y": 68,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 207,
+            "y": 72,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 207,
+            "y": 90,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 207,
+            "y": 108,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 208,
+            "y": 52,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 208,
+            "y": 63,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 208,
+            "y": 107,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 209,
+            "y": 49,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 209,
+            "y": 60,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 209,
+            "y": 70,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 209,
+            "y": 91,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 209,
+            "y": 92,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 209,
+            "y": 100,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 210,
+            "y": 4,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 210,
+            "y": 54,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 210,
+            "y": 241,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 210,
+            "y": 253,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 211,
+            "y": 5,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 211,
+            "y": 25,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 211,
+            "y": 27,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 211,
+            "y": 54,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 212,
+            "y": 16,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 212,
+            "y": 24,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 212,
+            "y": 37,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 212,
+            "y": 68,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 212,
+            "y": 195,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 212,
+            "y": 201,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 213,
+            "y": 18,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 213,
+            "y": 48,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 213,
+            "y": 85,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 213,
+            "y": 236,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 214,
+            "y": 32,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 214,
+            "y": 47,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 214,
+            "y": 201,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 214,
+            "y": 241,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 215,
+            "y": 5,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 215,
+            "y": 72,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 215,
+            "y": 76,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 216,
+            "y": 1,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 216,
+            "y": 41,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 216,
+            "y": 69,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 216,
+            "y": 139,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 216,
+            "y": 232,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 217,
+            "y": 15,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 217,
+            "y": 54,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 217,
+            "y": 57,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 217,
+            "y": 72,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 217,
+            "y": 95,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 217,
+            "y": 150,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 217,
+            "y": 232,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 218,
+            "y": 56,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 219,
+            "y": 153,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 220,
+            "y": 71,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 220,
+            "y": 126,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 221,
+            "y": 3,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 221,
+            "y": 39,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 221,
+            "y": 73,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 222,
+            "y": 32,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 222,
+            "y": 64,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 222,
+            "y": 145,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 222,
+            "y": 235,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 223,
+            "y": 17,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 223,
+            "y": 102,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 223,
+            "y": 150,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 223,
+            "y": 254,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 224,
+            "y": 24,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 224,
+            "y": 43,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 225,
+            "y": 25,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 225,
+            "y": 73,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 225,
+            "y": 88,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 225,
+            "y": 89,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 226,
+            "y": 66,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 226,
+            "y": 90,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 226,
+            "y": 103,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 227,
+            "y": 45,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 227,
+            "y": 81,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 227,
+            "y": 84,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 227,
+            "y": 89,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 228,
+            "y": 8,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 228,
+            "y": 26,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 228,
+            "y": 54,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 228,
+            "y": 90,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 229,
+            "y": 80,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 229,
+            "y": 214,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 229,
+            "y": 216,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 229,
+            "y": 248,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 230,
+            "y": 56,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 231,
+            "y": 2,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 231,
+            "y": 107,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 231,
+            "y": 225,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 232,
+            "y": 109,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 232,
+            "y": 247,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 233,
+            "y": 88,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 234,
+            "y": 80,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 234,
+            "y": 253,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 235,
+            "y": 98,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 236,
+            "y": 98,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 236,
+            "y": 238,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 236,
+            "y": 239,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 237,
+            "y": 68,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 237,
+            "y": 90,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 237,
+            "y": 99,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 237,
+            "y": 214,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 238,
+            "y": 85,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 238,
+            "y": 125,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 238,
+            "y": 225,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 239,
+            "y": 51,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 239,
+            "y": 108,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 239,
+            "y": 218,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 240,
+            "y": 10,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 240,
+            "y": 42,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 240,
+            "y": 57,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 240,
+            "y": 79,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 240,
+            "y": 84,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 240,
+            "y": 92,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 240,
+            "y": 184,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 240,
+            "y": 240,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 241,
+            "y": 5,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 241,
+            "y": 71,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 241,
+            "y": 109,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 242,
+            "y": 64,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 242,
+            "y": 96,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 243,
+            "y": 40,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 243,
+            "y": 77,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 243,
+            "y": 112,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 244,
+            "y": 35,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 244,
+            "y": 74,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 244,
+            "y": 95,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 244,
+            "y": 146,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 244,
+            "y": 158,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 244,
+            "y": 190,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 244,
+            "y": 252,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 245,
+            "y": 65,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 245,
+            "y": 68,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 245,
+            "y": 73,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 246,
+            "y": 19,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 246,
+            "y": 74,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 246,
+            "y": 93,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 246,
+            "y": 202,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 246,
+            "y": 254,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 247,
+            "y": 166,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 248,
+            "y": 45,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 248,
+            "y": 212,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 249,
+            "y": 115,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 249,
+            "y": 248,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 250,
+            "y": 51,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 250,
+            "y": 59,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 250,
+            "y": 61,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 250,
+            "y": 101,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 251,
+            "y": 207,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 252,
+            "y": 57,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 252,
+            "y": 82,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 252,
+            "y": 101,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 252,
+            "y": 218,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 252,
+            "y": 251,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 253,
+            "y": 89,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 253,
+            "y": 98,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 253,
+            "y": 130,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 253,
+            "y": 253,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 254,
+            "y": 22,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 254,
+            "y": 71,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 254,
+            "y": 93,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 254,
+            "y": 97,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 254,
+            "y": 117,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 254,
+            "y": 118,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 255,
+            "y": 21,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 255,
+            "y": 83,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 256,
+            "y": 89,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 257,
+            "y": 75,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 257,
+            "y": 249,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 258,
+            "y": 233,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 259,
+            "y": 121,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 260,
+            "y": 45,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 260,
+            "y": 84,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 260,
+            "y": 253,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 261,
+            "y": 39,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 261,
+            "y": 59,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 261,
+            "y": 71,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 261,
+            "y": 94,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 261,
+            "y": 96,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 262,
+            "y": 86,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 262,
+            "y": 109,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 263,
+            "y": 62,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 263,
+            "y": 87,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 263,
+            "y": 106,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 263,
+            "y": 127,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 265,
+            "y": 50,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 265,
+            "y": 62,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 266,
+            "y": 24,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 266,
+            "y": 99,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 266,
+            "y": 127,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 267,
+            "y": 121,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 267,
+            "y": 198,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 267,
+            "y": 235,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 268,
+            "y": 76,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 268,
+            "y": 114,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 268,
+            "y": 125,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 268,
+            "y": 176,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 268,
+            "y": 206,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 268,
+            "y": 252,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 269,
+            "y": 93,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 269,
+            "y": 137,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 269,
+            "y": 187,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 270,
+            "y": 3,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 270,
+            "y": 119,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 270,
+            "y": 194,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 271,
+            "y": 43,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 271,
+            "y": 74,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 271,
+            "y": 87,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 271,
+            "y": 114,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 271,
+            "y": 145,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 272,
+            "y": 30,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 272,
+            "y": 69,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 272,
+            "y": 89,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 272,
+            "y": 106,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 272,
+            "y": 131,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 272,
+            "y": 183,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 273,
+            "y": 114,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 273,
+            "y": 133,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 274,
+            "y": 42,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 274,
+            "y": 52,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 274,
+            "y": 53,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 275,
+            "y": 39,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 275,
+            "y": 78,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 275,
+            "y": 97,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 275,
+            "y": 110,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 275,
+            "y": 122,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 276,
+            "y": 38,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 276,
+            "y": 91,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 276,
+            "y": 126,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 277,
+            "y": 101,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 277,
+            "y": 102,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 277,
+            "y": 121,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 277,
+            "y": 126,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 277,
+            "y": 244,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 278,
+            "y": 115,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 278,
+            "y": 183,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 279,
+            "y": 5,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 279,
+            "y": 17,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 279,
+            "y": 57,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 279,
+            "y": 111,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 279,
+            "y": 171,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 279,
+            "y": 244,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 280,
+            "y": 6,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 280,
+            "y": 113,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 280,
+            "y": 126,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 280,
+            "y": 127,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 280,
+            "y": 133,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 280,
+            "y": 175,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 280,
+            "y": 190,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 281,
+            "y": 64,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 281,
+            "y": 78,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 281,
+            "y": 100,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 281,
+            "y": 148,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 281,
+            "y": 152,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 281,
+            "y": 191,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 281,
+            "y": 231,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 282,
+            "y": 89,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 282,
+            "y": 118,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 282,
+            "y": 125,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 282,
+            "y": 135,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 283,
+            "y": 88,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 283,
+            "y": 96,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 283,
+            "y": 251,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 284,
+            "y": 123,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 284,
+            "y": 197,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 284,
+            "y": 209,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 284,
+            "y": 234,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 285,
+            "y": 113,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 285,
+            "y": 117,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 285,
+            "y": 129,
+            "type": "Bifurcation"
+        },
+        {
+            "x": 285,
+            "y": 160,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 285,
+            "y": 197,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 285,
+            "y": 227,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 285,
+            "y": 238,
+            "type": "Ridge Ending"
+        },
+        {
+            "x": 286,
+            "y": 186,
+            "type": "Ridge Ending"
+        }
+    ]
+}

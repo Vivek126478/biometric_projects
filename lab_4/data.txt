@@ -1,0 +1,7 @@
+Agency Memo
+===========
+Project Atlas contains restricted operational notes, analyst assignments, and internal deployment dates.
+
+Classification: Highly Confidential
+Handling: Internal systems only
+Access Rule: Release only after successful fingerprint-based key regeneration.
